@@ -1,0 +1,311 @@
+/* Consultas Styles */
+.consultas {
+  display: flex;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.consultas-main {
+  flex: 1;
+  margin-left: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  background: white;
+  padding: 20px 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-info h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin: 0 0 5px 0;
+}
+
+.header-info p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.filtro-select {
+  padding: 8px 12px;
+  border: 2px solid #e8e8e8;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  color: #2c3e50;
+  cursor: pointer;
+}
+
+.filtro-select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.consultas-container {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.table-header h2 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin: 0;
+  font-weight: bold;
+}
+
+.total-mensajes {
+  background: #3498db;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.consultas-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.consultas-table th {
+  background: #2c3e50;
+  color: white;
+  padding: 15px 12px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 12px;
+  position: sticky;
+  top: 0;
+}
+
+.consultas-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #e8e8e8;
+  vertical-align: top;
+}
+
+.consultas-table tr:hover {
+  background: #f8f9fa;
+}
+
+.fila-consulta.fila-nueva {
+  background: #e3f2fd;
+  border-left: 4px solid #3498db;
+}
+
+/* Estados y prioridades */
+.estado-badge, .prioridad-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.estado-nuevo {
+  background: #ffeaa7;
+  color: #e17055;
+}
+
+.estado-proceso {
+  background: #81ecec;
+  color: #00cec9;
+}
+
+.estado-respondido {
+  background: #55efc4;
+  color: #00b894;
+}
+
+.prioridad-alta {
+  background: #ff7675;
+  color: #d63031;
+}
+
+.prioridad-media {
+  background: #fdcb6e;
+  color: #e17055;
+}
+
+.prioridad-baja {
+  background: #74b9ff;
+  color: #0984e3;
+}
+
+/* Información de usuario y contacto */
+.usuario-info strong {
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.contacto-info {
+  font-size: 12px;
+  color: #666;
+}
+
+.telefono {
+  color: #3498db;
+  font-weight: 500;
+}
+
+.tipo-tramite {
+  background: #e3f2fd;
+  color: #3498db;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.mensaje-preview {
+  max-width: 200px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.fecha {
+  font-size: 12px;
+  color: #95a5a6;
+  font-weight: 500;
+}
+
+/* Acciones */
+.acciones {
+  display: flex;
+  gap: 5px;
+}
+
+.acciones button {
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.acciones button:hover {
+  background: #e8e8e8;
+  transform: scale(1.1);
+}
+
+.btn-responder:hover {
+  background: #3498db !important;
+  color: white;
+}
+
+.btn-ver:hover {
+  background: #27ae60 !important;
+  color: white;
+}
+
+.btn-procesar:hover {
+  background: #e74c3c !important;
+  color: white;
+}
+
+/* Sin mensajes */
+.sin-mensajes {
+  padding: 60px 20px;
+  text-align: center;
+  color: #95a5a6;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .consultas-table {
+    font-size: 13px;
+  }
+  
+  .consultas-table th,
+  .consultas-table td {
+    padding: 12px 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .consultas-main {
+    margin-left: 0;
+  }
+  
+  .main-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .main-content {
+    padding: 20px 15px;
+  }
+  
+  .table-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .consultas-table {
+    font-size: 12px;
+  }
+  
+  .mensaje-preview {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .consultas-table th:nth-child(4),
+  .consultas-table td:nth-child(4) {
+    max-width: 120px;
+  }
+  
+  .acciones {
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .acciones button {
+    padding: 4px;
+    font-size: 12px;
+  }
+}

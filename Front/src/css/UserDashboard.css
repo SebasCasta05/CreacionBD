@@ -1,0 +1,276 @@
+/* UserDashboard Styles - Misma paleta que Admin */
+.user-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.user-main {
+  flex: 1;
+  margin-left: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  background: white;
+  padding: 20px 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-info h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin: 0 0 5px 0;
+}
+
+.header-info p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+}
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.notification-btn, .profile-btn {
+  background: #3498db;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.notification-btn:hover, .profile-btn:hover {
+  background: #2980b9;
+  transform: scale(1.1);
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.content-title {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.welcome-message {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.welcome-message strong {
+  color: #3498db;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  border-top: 4px solid #3498db;
+}
+
+.stat-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.stat-card h3 {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0 0 5px 0;
+}
+
+.stat-trend {
+  font-size: 12px;
+  color: #3498db;
+  font-weight: 500;
+}
+
+/* Recent Section */
+.recent-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.recent-section h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.tramites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tramite-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #3498db;
+}
+
+.tramite-icon {
+  font-size: 30px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.tramite-info {
+  flex: 1;
+}
+
+.tramite-info h4 {
+  margin: 0 0 5px 0;
+  color: #2c3e50;
+}
+
+.tramite-info p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.status-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: default;
+}
+
+.status-btn.process {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-btn.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* Content Sections */
+.content-section {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+.placeholder-content {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.placeholder-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.placeholder-content h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .user-main {
+    margin-left: 0;
+  }
+  
+  .main-header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .main-content {
+    padding: 20px 15px;
+  }
+  
+  .content-title {
+    font-size: 24px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tramite-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
